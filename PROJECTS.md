@@ -18,13 +18,27 @@ A custom e-commerce platform and operating storefront for a baby-care and matern
 
 - **Commerce:** Product discovery, cart and checkout, ordering, inventory, and administrative workflows.
 - **Operations:** Courier integration, role-based access, order handling, and ongoing maintenance.
-- **Engineering:** Security controls, analytics, technical SEO, deployment, and performance improvements.
+- **Engineering:** Security controls, analytics, technical SEO, automated testing, deployment, and performance improvements.
 
-**Stack:** Next.js · React · TypeScript · MongoDB / Mongoose · Auth.js · Vercel · Cloudflare
+**Stack:** Next.js · React · TypeScript · MongoDB / Mongoose · Auth.js · Redis · Vercel · Cloudflare
 
 **Explore:** [Live website](https://nestamart.com) · Source repository is private.
 
-### 2. Amar Shanchay — Financial & Business Operating System
+### 2. [Personal Portfolio — Dynamic Website & Custom CMS](https://arifhossainrumi.com)
+
+**Status:** Ongoing development and staged releases · **Source:** Private repository
+
+A self-managed professional website combining a public portfolio and service pages with a custom content-management foundation.
+
+- **Public experience:** Responsive pages, project and service content, accessibility, technical SEO and social sharing metadata.
+- **Backend:** PostgreSQL / Neon, Drizzle ORM, authentication and content-management workflows.
+- **Engineering:** Automated testing, CI, security checks, cloud media storage and isolated preview-to-production release verification.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Neon PostgreSQL · Drizzle ORM · Better Auth · Vercel · Cloudflare
+
+**Explore:** [Portfolio website](https://arifhossainrumi.com). Additional features and improvements remain subject to staged release and verification.
+
+### 3. Amar Shanchay — Financial & Business Operating System
 
 **Status:** In development · **Source:** Private repository
 
@@ -39,7 +53,7 @@ A modular platform exploring the connections between personal finance, shared-li
 
 Development work is not presented as a publicly released or externally validated product.
 
-### 3. Clydria — Digital Design & Engineering Studio
+### 4. Clydria — Digital Design & Engineering Studio
 
 **Status:** In development / pre-launch · **Source:** Private repository
 
@@ -57,7 +71,7 @@ This is an owned studio initiative, not a completed client case study.
 
 ## Prototypes & independent engineering work
 
-### 4. The Lost Atlas — 2D Puzzle Adventure
+### 5. The Lost Atlas — 2D Puzzle Adventure
 
 **Status:** Playable prototype / ongoing development · **Source:** Private repository
 
@@ -70,20 +84,6 @@ An original Android-first, treasure-hunting puzzle adventure built with Godot.
 **Stack:** Godot 4 · GDScript
 
 The current work is a bounded prototype, not a published game or complete multi-location adventure.
-
-### 5. Personal Portfolio V2 — Self-managed Portfolio Platform
-
-**Status:** In development · **Source:** Private repository
-
-A new portfolio intended to combine a strong public-facing experience with a self-managed content system.
-
-- Developed the public experience and structured service-specific pages.
-- Added SEO, accessibility, CI, test coverage, security checks, and preview-environment safeguards.
-- Established a guarded PostgreSQL/Drizzle foundation; admin authentication and the content-management experience are not yet live.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · Neon PostgreSQL · Drizzle ORM
-
-The existing public portfolio domain is not claimed here as a deployment of V2.
 
 ---
 
