@@ -164,6 +164,18 @@ A self-managed professional website with a public portfolio, service pages and a
 
 **Source:** Private repository. Additional improvements are subject to staged release and verification.
 
+### [Professional Web Engineering Skill](https://github.com/arifhossainrumi/professional-web-engineering-skill) · Open source
+
+A modular AI agent skill for professional web engineering, from brand-specific UI/UX and architecture to secure implementation, testing, performance, SEO and release readiness.
+
+- Designed 24 engineering reference modules, 10 reusable templates and selective context loading, supported by 51 source groups.
+- Built automated validation, regression tests, content integrity checks and reproducible release tooling.
+- Published v1.2.1 under MIT with protected branches, verified release assets and GitHub Actions CI.
+
+**Focus:** AI Agent Skills · Developer Tooling · Python · Software Architecture · DevSecOps · GitHub Actions
+
+**Explore:** [Source code](https://github.com/arifhossainrumi/professional-web-engineering-skill) · [Stable release](https://github.com/arifhossainrumi/professional-web-engineering-skill/releases/latest)
+
 ### Amar Shanchay — Financial & Business Operating System · In development
 
 A multi-workspace platform for personal finance, shared living, and small-business operations.
