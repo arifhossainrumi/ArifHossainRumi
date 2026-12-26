@@ -1,6 +1,6 @@
 # Project Portfolio
 
-A curated view of the products, experiments, and analytical work I've built or am developing. It spans full-stack engineering, financial tools, game prototyping, and earlier data science work.
+A curated view of the products, experiments, and analytical work I've built or am developing. It spans full-stack engineering, AI agent tooling, financial tools, game prototyping, and earlier data science work.
 
 **Status matters:** Live products, in-development work, and prototypes are labeled separately. Some repositories are private, so those projects are described without source links or confidential implementation details.
 
@@ -69,9 +69,28 @@ This is an owned studio initiative, not a completed client case study.
 
 ---
 
+## AI agent engineering & developer tooling
+
+### 5. [Professional Web Engineering Skill](https://github.com/arifhossainrumi/professional-web-engineering-skill)
+
+**Status:** Published open-source project · **Role:** Creator and maintainer · **License:** MIT
+
+A modular AI agent skill that guides distinctive UI/UX, architecture, frontend and backend engineering, security, accessibility, testing, performance, SEO and production delivery.
+
+- **Architecture:** 24 reference modules, 10 reusable templates and 51 source groups, with selective context loading and risk-based routing.
+- **Quality:** Automated package validation, regression tests, content fingerprint checks and release integrity verification.
+- **Delivery:** Versioned portable releases, protected branches, GitHub Actions CI and dependency monitoring.
+- **Portability:** Documented installation routes for Codex, Antigravity, Claude Code, and ChatGPT; native runtime compatibility varies by host.
+
+**Stack & practices:** Python · Markdown · AI Agent Skills · Git · GitHub Actions · DevSecOps
+
+**Explore:** [Source code](https://github.com/arifhossainrumi/professional-web-engineering-skill) · [Stable release](https://github.com/arifhossainrumi/professional-web-engineering-skill/releases/latest) · [Installation guide](https://github.com/arifhossainrumi/professional-web-engineering-skill/blob/main/docs/INSTALLATION.md)
+
+---
+
 ## Prototypes & independent engineering work
 
-### 5. The Lost Atlas — 2D Puzzle Adventure
+### 6. The Lost Atlas — 2D Puzzle Adventure
 
 **Status:** Playable prototype / ongoing development · **Source:** Private repository
 
@@ -89,7 +108,7 @@ The current work is a bounded prototype, not a published game or complete multi-
 
 ## Data analytics & machine learning
 
-### 6. [Dhaka House Rent Prediction](https://github.com/arifhossainrumi/House_price_Prediction)
+### 7. [Dhaka House Rent Prediction](https://github.com/arifhossainrumi/House_price_Prediction)
 
 **Status:** Earlier ML / web application project
 
@@ -99,7 +118,7 @@ The current work is a bounded prototype, not a published game or complete multi-
 
 **Stack:** Python · Pandas · scikit-learn · Flask · Flutter Web
 
-### 7. [Dhaka Ride-Hailing Analysis](https://github.com/arifhossainrumi/Dhaka-Ride-Hailing-Analysis)
+### 8. [Dhaka Ride-Hailing Analysis](https://github.com/arifhossainrumi/Dhaka-Ride-Hailing-Analysis)
 
 **Status:** Earlier analytics project · **Dataset:** Simulated, not real-world operator data
 
@@ -109,7 +128,7 @@ The current work is a bounded prototype, not a published game or complete multi-
 
 **Stack:** Python · PostgreSQL / SQL · Power BI
 
-### 8. [Customer Shopping Behavior Analysis](https://github.com/arifhossainrumi/Customer-Shopping-Behavior-Analysis)
+### 9. [Customer Shopping Behavior Analysis](https://github.com/arifhossainrumi/Customer-Shopping-Behavior-Analysis)
 
 **Status:** Earlier analytics / machine learning project
 
@@ -119,7 +138,7 @@ The current work is a bounded prototype, not a published game or complete multi-
 
 **Stack:** Python · SQL / PostgreSQL · scikit-learn · Power BI
 
-### 9. [E-commerce Sales Analysis](https://github.com/arifhossainrumi/E-commerce-Sales-Analysis)
+### 10. [E-commerce Sales Analysis](https://github.com/arifhossainrumi/E-commerce-Sales-Analysis)
 
 **Status:** Earlier exploratory analytics project
 
