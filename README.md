@@ -164,6 +164,20 @@ A self-managed professional website with a public portfolio, service pages and a
 
 **Source:** Private repository. Additional improvements are subject to staged release and verification.
 
+### [Noyon Eyewear — Interactive 3D Commerce](https://arifhossainrumi.com/projects/noyon-eyewear) · Live demo
+
+An independent, non-commercial frontend demonstration of an interactive eyewear shopping experience for the Bangladesh market.
+
+- Built real-time 360° procedural 3D eyewear visualization, finish and frame customization, and personalized frame recommendations.
+- Developed responsive product discovery, optical lens configuration, and simulated checkout without real transactions or commercial backend services.
+- Optimized asset delivery and social previews, with automated accessibility checks, cross-browser testing, and static edge deployment.
+
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Three.js · WebGL 2 · Vitest · Playwright · Cloudflare Workers Static Assets
+
+**Explore:** [Portfolio case study](https://arifhossainrumi.com/projects/noyon-eyewear) · [Live demo](https://noyon-demo.arifhossainrumi.com/) · [Public showcase](https://github.com/arifhossainrumi/noyon-showcase)
+
+**Source:** Private repository; public showcase contains documentation and approved demonstration visuals.
+
 ### [Professional Web Engineering Skill](https://github.com/arifhossainrumi/professional-web-engineering-skill) · Open source
 
 A modular AI agent skill for professional web engineering, from brand-specific UI/UX and architecture to secure implementation, testing, performance, SEO and release readiness.
